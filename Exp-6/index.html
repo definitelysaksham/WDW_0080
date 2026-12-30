@@ -1,42 +1,101 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ShopEasy</title>
   <style>
-    body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 20px; }
-    .container { border: 1px solid #222; width: 85%; margin: auto; padding: 10px; min-height: 300px; }
-    h1 { background: #343a40; color: #fff; text-align: center; padding: 12px; margin: 0; font-size: 1.5rem; }
-    .product { width: 260px; background: #fff; margin: 20px auto; border: 1px solid #ddd; padding-bottom: 10px; }
-    .product img { width: 100%; height: 130px; object-fit: contain; background: #eee; }
-    .details { padding: 10px; }
-    .details h2 { font-size: 14px; margin: 0 0 5px; }
-    .details p { font-size: 11px; color: gray; margin: 5px 0; }
-    .price { color: #198754; font-weight: bold; }
-    .old-price { color: gray; text-decoration: line-through; font-size: 11px; margin-left: 6px; }
-    button { width: 100%; padding: 8px; background: #0878d1; color: #fff; border: 0; cursor: pointer; }
-    button:hover { background: #0056a3; }
-    button:focus-visible { outline: 3px solid #111; outline-offset: 3px; }
-    @media (max-width: 520px) {
-      body { margin: 12px; }
-      .container { box-sizing: border-box; width: 100%; min-height: 0; }
-      .product { box-sizing: border-box; width: min(260px, 100%); }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 20px;
+    }
+
+    .container {
+      border: 1px solid black;
+      width: 85%;
+      margin: auto;
+      padding: 10px;
+      min-height: 300px;
+    }
+
+    h2 {
+      background-color: #343a40;
+      color: white;
+      text-align: center;
+      padding: 12px;
+      margin: 0;
+    }
+
+    .product {
+      width: 260px;
+      background-color: white;
+      margin: 20px auto;
+      border: 1px solid #ddd;
+      padding-bottom: 10px;
+    }
+
+    .product img {
+      width: 100%;
+      height: 130px;
+      object-fit: contain;
+      background-color: #eee;
+    }
+
+    .details {
+      padding: 10px;
+    }
+
+    .details h3 {
+      font-size: 14px;
+      margin: 0 0 5px;
+    }
+
+    .details p {
+      font-size: 11px;
+      color: gray;
+      margin: 5px 0;
+    }
+
+    .price {
+      color: #198754;
+      font-weight: bold;
+    }
+
+    .old-price {
+      color: gray;
+      text-decoration: line-through;
+      font-size: 11px;
+    }
+
+    button {
+      width: 100%;
+      padding: 8px;
+      background-color: #0878d1;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0056a3;
     }
   </style>
 </head>
 <body>
-  <main class="container">
-    <h1>ShopEasy</h1>
-    <article class="product">
-      <img src="https://media.istockphoto.com/id/483960103/photo/blank-black-t-shirt-front-with-clipping-path.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=d8qlXILMYhugXGw6zX7Jer2SLPrLPORfsDsfRDWc-50=" alt="Classic black cotton T-shirt">
+  <div class="container">
+    <h2>ShopEasy</h2>
+    <div class="product">
+      <img src="https://media.istockphoto.com/id/483960103/photo/blank-black-t-shirt-front-with-clipping-path.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=d8qlXILMYhugXGw6zX7J-er2SLPrLPORfsDsfRDWc-50=" alt="Classic Cotton T-Shirt">
       <div class="details">
-        <h2>Classic Cotton T-Shirt</h2>
+        <h3>Classic Cotton T-Shirt</h3>
         <p>Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
-        <p><span class="price">₹799</span> <span class="old-price">₹1,499</span></p>
+        <span class="price">₹799</span>
+        <span class="old-price">₹1,499</span>
+        <br><br>
         <button type="button">Add to Cart</button>
       </div>
-    </article>
-  </main>
+    </div>
+  </div>
 </body>
 </html>
