@@ -17,6 +17,12 @@
     .old-price { color: gray; text-decoration: line-through; font-size: 11px; margin-left: 6px; }
     button { width: 100%; padding: 8px; background: #0878d1; color: #fff; border: 0; cursor: pointer; }
     button:hover { background: #0056a3; }
+    button:focus-visible { outline: 3px solid #111; outline-offset: 3px; }
+    @media (max-width: 520px) {
+      body { margin: 12px; }
+      .container { box-sizing: border-box; width: 100%; min-height: 0; }
+      .product { box-sizing: border-box; width: min(260px, 100%); }
+    }
   </style>
 </head>
 <body>
